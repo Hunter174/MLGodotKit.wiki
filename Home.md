@@ -1,0 +1,31 @@
+# MLGodotKit
+
+Machine learning and numerical computing utilities for Godot, powered by Eigen.
+
+MLGodotKit provides a growing set of linear algebra utilities and learning primitives designed for data-driven gameplay, reinforcement learning, and in-engine ML experimentation in Godot.
+
+The goal is not to replicate Python ML ecosystems, but to expose practical, performant building blocks that integrate cleanly with Godot’s scripting model.
+
+# Design philosophy
+
+* Thin wrappers, not reimplementations
+Core numerical functionality is backed by Eigen and exposed with minimal abstraction.
+
+* sklearn-inspired APIs
+Learning components follow familiar fit / predict / score semantics.
+
+* Godot-first ergonomics
+Uses native Godot types (Array, Dictionary) and avoids template-heavy interfaces.
+
+* Incremental and modular
+Features are added as concrete use cases arise, not as speculative completeness.Welcome to the MLGodotKit wiki!
+
+***
+## API
+* [LRNode](url)
+* [NNNode](url)
+* [DTNode](url)
+* [Linalg](url)
+
+
+
