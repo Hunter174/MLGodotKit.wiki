@@ -1,7 +1,8 @@
+***
 # Linalg API
 ## Basic Matrix Operations
+***
 ### `Linalg.add(A, B)`
-
 **Description**  
 Computes the elementwise sum of two matrices `A` and `B`.
 
@@ -30,7 +31,7 @@ var B = [[5, 6], [7, 8]]
 var result = Linalg.add(A, B)
 # result == [[6.0, 8.0], [10.0, 12.0]]
 ```
-
+***
 ### `Linalg.mult(A, B)`
 
 **Description**  
@@ -61,7 +62,7 @@ var B = [[5, 6], [7, 8]]
 var result = Linalg.mult(A, B)
 # result == [[19.0, 22.0], [43.0, 50.0]]
 ```
-
+***
 ### `Linalg.scalar_mult(A, s)`
 
 **Description**  
@@ -91,7 +92,7 @@ var A = [[1, 2], [3, 4]]
 var result = Linalg.scalar_mult(A, 2.0)
 # result == [[2.0, 4.0], [6.0, 8.0]]
 ```
-
+***
 ### `Linalg.elem_mult(A, B)`
 
 **Description**  
@@ -122,7 +123,7 @@ var B = [[5, 6], [7, 8]]
 var result = Linalg.elem_mult(A, B)
 # result == [[5.0, 12.0], [21.0, 32.0]]
 ```
-
+***
 ### `Linalg.transpose(A)`
 
 **Description**  
@@ -150,7 +151,7 @@ var A = [[1, 2], [3, 4]]
 var result = Linalg.transpose(A)
 # result == [[1.0, 3.0], [2.0, 4.0]]
 ```
-
+***
 ### `Linalg.inv(A)`
 
 **Description**  
@@ -182,6 +183,8 @@ var result = Linalg.inv(A)
 ```
 
 ## Reductions & Global Statistics
+***
+
 ### `Linalg.sum(A)`
 
 **Description**  
@@ -209,6 +212,8 @@ var A = [[1, 2], [3, 4]]
 var result = Linalg.sum(A)
 # result == 10.0
 ```
+***
+
 ### `Linalg.mean(A)`
 
 **Description**  
@@ -236,6 +241,7 @@ var A = [[1, 2], [3, 4]]
 var result = Linalg.mean(A)
 # result == 2.5
 ```
+***
 
 ### `Linalg.min(A)`
 
@@ -264,7 +270,7 @@ var A = [[1, 2], [3, 4]]
 var result = Linalg.min(A)
 # result == 1.0
 ```
-
+***
 ### `Linalg.max(A)`
 
 **Description**  
@@ -292,7 +298,7 @@ var A = [[1, 2], [3, 4]]
 var result = Linalg.max(A)
 # result == 4.0
 ```
-
+***
 ### `Linalg.trace(A)`
 
 **Description**  
@@ -320,7 +326,7 @@ var A = [[1, 2], [3, 4]]
 var result = Linalg.trace(A)
 # result == 5.0
 ```
-
+***
 ### `Linalg.norm(A)`
 
 **Description**  
@@ -350,6 +356,7 @@ var result = Linalg.norm(A)
 ```
 
 ## Row-wise Operations
+***
 ### `Linalg.row_sum(A)`
 
 **Description**  
@@ -376,7 +383,7 @@ var A = [[1, 2], [3, 4]]
 var result = Linalg.row_sum(A)
 # result == [3.0, 7.0]
 ```
-
+***
 ### `Linalg.row_mean(A)`
 
 **Description**  
@@ -404,7 +411,7 @@ var A = [[1, 2], [3, 4]]
 var result = Linalg.row_mean(A)
 # result == [1.5, 3.5]
 ```
-
+***
 ### `Linalg.row_norm(A)`
 
 **Description**  
@@ -432,7 +439,7 @@ var A = [[3, 4], [5, 12]]
 var result = Linalg.row_norm(A)
 # result == [5.0, 13.0]
 ```
-
+***
 ### `Linalg.get_row(A, i)`
 
 **Description**  
@@ -464,6 +471,8 @@ var result = Linalg.get_row(A, 1)
 ```
 
 ## Column-wise Operations
+***
+
 ### `Linalg.col_sum(A)`
 
 **Description**  
@@ -490,6 +499,8 @@ var A = [[1, 2], [3, 4]]
 var result = Linalg.col_sum(A)
 # result == [4.0, 6.0]
 ```
+***
+
 ### `Linalg.col_mean(A)`
 
 **Description**  
@@ -517,6 +528,8 @@ var A = [[1, 2], [3, 4]]
 var result = Linalg.col_mean(A)
 # result == [2.0, 3.0]
 ```
+***
+
 ### `Linalg.col_norm(A)`
 
 **Description**  
@@ -544,6 +557,8 @@ var A = [[3, 5], [4, 12]]
 var result = Linalg.col_norm(A)
 # result == [5.0, 13.0]
 ```
+***
+
 ### `Linalg.get_col(A, j)`
 
 **Description**  
@@ -574,6 +589,8 @@ var result = Linalg.get_col(A, 0)
 # result == [1.0, 3.0]
 ```
 ## Matrix Structure & Indexing
+***
+
 ### `Linalg.diag(A)`
 
 **Description**  
@@ -602,6 +619,7 @@ var result = Linalg.diag(A)
 # result == [1.0, 4.0]
 ```
 ### `Linalg.block(A, r0, c0, r, c)`
+***
 
 **Description**  
 Extracts a contiguous submatrix (block) from matrix `A`.
@@ -642,6 +660,7 @@ var result = Linalg.block(A, 0, 1, 2, 2)
 # result == [[2.0, 3.0], [5.0, 6.0]]
 ```
 ### `Linalg.reshape(A, rows, cols)`
+***
 
 **Description**  
 Reshapes matrix `A` into a new matrix with the specified number of rows and columns.
@@ -674,6 +693,8 @@ var result = Linalg.reshape(A, 1, 4)
 ```
 
 ## Vector Operations
+***
+
 ### `Linalg.dot(a, b)`
 
 **Description**  
@@ -704,6 +725,8 @@ var b = [4, 5, 6]
 var result = Linalg.dot(a, b)
 # result == 32.0
 ```
+***
+
 ### `Linalg.normalize(a)`
 
 **Description**  
@@ -731,6 +754,8 @@ var a = [3, 4]
 var result = Linalg.normalize(a)
 # result == [0.6, 0.8]
 ```
+***
+
 ### `Linalg.cross(a, b)`
 
 **Description**  
@@ -795,6 +820,8 @@ var b = [9, 8]
 var result = Linalg.solve(A, b)
 # result == [2.0, 3.0]
 ```
+***
+
 ### `Linalg.least_squares(A, b)`
 
 **Description**  
@@ -826,6 +853,8 @@ var b = [1, 2, 2]
 var result = Linalg.least_squares(A, b)
 # result == [0.6666667, 0.5]
 ```
+***
+
 ### `Linalg.pinv(A)`
 
 **Description**  
@@ -857,6 +886,8 @@ var result = Linalg.pinv(A)
 ```
 
 ## Matrix Decompositions
+***
+
 ### `Linalg.qr(A)`
 
 **Description**  
@@ -888,6 +919,8 @@ var result = Linalg.qr(A)
 var Q = result["Q"]
 var R = result["R"]
 ```
+***
+
 ### `Linalg.svd(A)`
 
 **Description**  
@@ -955,6 +988,8 @@ var result = Linalg.eig(A)
 var values = result["values"]
 var vectors = result["vectors"]
 ```
+***
+
 ### `Linalg.lu(A)`
 
 **Description**  
@@ -992,6 +1027,7 @@ var P = result["P"]
 ```
 
 ## Matrix Construction
+***
 ### `Linalg.zeros(rows, cols)`
 
 **Description**  
@@ -1019,6 +1055,7 @@ Creates a matrix of the specified shape filled with zeros.
 var result = Linalg.zeros(2, 3)
 # result == [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0]]
 ```
+***
 
 ### `Linalg.ones(rows, cols)`
 
@@ -1047,6 +1084,7 @@ Creates a matrix of the specified shape filled with ones.
 var result = Linalg.ones(2, 3)
 # result == [[1.0, 1.0, 1.0], [1.0, 1.0, 1.0]]
 ```
+***
 
 ### `Linalg.full(rows, cols, value)`
 
@@ -1077,6 +1115,7 @@ Creates a matrix of the specified shape filled with a constant value.
 var result = Linalg.full(2, 3, 5.0)
 # result == [[5.0, 5.0, 5.0], [5.0, 5.0, 5.0]]
 ```
+***
 
 ### `Linalg.eye(n)`
 
@@ -1107,6 +1146,7 @@ var result = Linalg.eye(3)
 #   [0.0, 0.0, 1.0]
 # ]
 ```
+***
 
 ### `Linalg.rand(rows, cols)`
 
@@ -1135,6 +1175,7 @@ Creates a matrix of the specified shape filled with random values drawn from a u
 var result = Linalg.rand(2, 2)
 # result == [[0.13, 0.87], [0.42, 0.09]]  # example output
 ```
+***
 
 ### `Linalg.randn(rows, cols)`
 
@@ -1163,3 +1204,4 @@ Creates a matrix of the specified shape filled with random values drawn from a s
 var result = Linalg.randn(2, 2)
 # result == [[-0.31, 1.24], [0.57, -0.88]]  # example output
 ```
+***
