@@ -8,24 +8,33 @@ The goal is not to replicate Python ML ecosystems, but to expose practical, perf
 
 # Design philosophy
 
-* Thin wrappers, not reimplementations
-Core numerical functionality is backed by Eigen and exposed with minimal abstraction.
-
-* sklearn-inspired APIs
-Learning components follow familiar fit / predict / score semantics.
-
-* Godot-first ergonomics
-Uses native Godot types (Array, Dictionary) and avoids template-heavy interfaces.
-
-* Incremental and modular
-Features are added as concrete use cases arise, not as speculative completeness.Welcome to the MLGodotKit wiki!
+* Thin wrappers, not reimplementations. Core numerical functionality is backed by Eigen and exposed with minimal abstraction.
+* sklearn-inspired APIs Learning components follow familiar fit / predict / score semantics.
+* Godot-first ergonomics Uses native Godot types (Array, Dictionary) and avoids template-heavy interfaces.
+* Incremental and modular Features are added as concrete use cases arise, not as speculative completeness.Welcome to the MLGodotKit wiki!
 
 ***
-## API
-* [LRNode](url)
-* [NNNode](url)
-* [DTNode](url)
-* [Linalg](url)
+### **Modules**
+[`Linalg`](link)
 
+Low-level linear algebra utilities.
+Provides common matrix and vector operations, solvers, and decompositions needed for numerical workflows and ML algorithms.
 
+Includes:
+* Matrix arithmetic and reductions
+* Linear system solvers and least squares
+* SVD, QR, LU, eigen decomposition
+* Matrix construction and reshaping
+***
+### **Classes**
+[`DTreeNode`](link)
 
+Simple CART classification tree
+***
+[`NNNode`](link)
+
+Simple linear regression implemented through stochastic gradient descent
+
+***
+[`LRNode`](link)
+Simple implementation of a neural network
